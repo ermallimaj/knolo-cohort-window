@@ -1,0 +1,10 @@
+[
+  {"id":"A1","group":"A","signup":0,"orders":[2]},
+  {"id":"A2","group":"A","signup":0,"orders":[6]},
+  {"id":"A3","group":"A","signup":0,"orders":[7]},
+  {"id":"A4","group":"A","signup":0,"orders":[]},
+  {"id":"B1","group":"B","signup":6,"orders":[7]},
+  {"id":"B2","group":"B","signup":6,"orders":[9]},
+  {"id":"B3","group":"B","signup":6,"orders":[12]},
+  {"id":"B4","group":"B","signup":6,"orders":[]}
+]
